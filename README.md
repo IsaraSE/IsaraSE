@@ -1,134 +1,248 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Tech Stack Banner" width="100%" />
+  <img src="./assets/banner.png" alt="Isara Ekanayake" width="100%" />
+</p>
+
+<h1 align="center">Isara Ekanayake</h1>
+
+<p align="center">
+  <strong>Software Engineer</strong> &nbsp;·&nbsp; Full-Stack Development &nbsp;·&nbsp; Microservices &amp; Cloud
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-brightgreen?style=flat-square" />
-  <img src="https://img.shields.io/badge/Specialization-Microservices%20%26%20Cloud-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-success?style=flat-square" />
-</p>
-
----
-
-### 💻 About Me
-
-```javascript
-const isara = {
-    role: "Software Engineering Student @ SLIIT",
-    focus: ["Full-Stack Development", "Microservices", "Cloud-Native Apps"],
-    strengths: ["Fast Learner", "Problem Solver", "Team Player"],
-    currentlyLearning: ["Advanced AWS", "System Design", "DevOps"],
-    lookingFor: "Opportunities to build impactful software solutions"
-};
-```
-
-<h3 align="center">🔗 Connect with me</h3>
-<p align="center">
-  <a href="https://www.linkedin.com/in/isara-ekanayake-78b562318" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/isara-ekanayake-78b562318/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-161b22?style=flat&logo=linkedin&logoColor=58a6ff" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-eaeef2?style=flat&logo=linkedin&logoColor=0a66c2" />
+      <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" height="24" />
+    </picture>
   </a>
-  <a href="mailto:isaraekanayake123@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/IsaraSE" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  &nbsp;&nbsp;
+  <a href="mailto:em.isaraekanayake@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/em.isaraekanayake%40gmail.com-161b22?style=flat&logo=gmail&logoColor=f85149" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/em.isaraekanayake%40gmail.com-eaeef2?style=flat&logo=gmail&logoColor=d14836" />
+      <img src="https://img.shields.io/badge/em.isaraekanayake%40gmail.com-161b22?style=flat&logo=gmail&logoColor=f85149" alt="Email" height="24" />
+    </picture>
   </a>
 </p>
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=isaraSE&label=Profile%20views&color=0e75b6&style=flat" alt="isaraSE" />
-</p>
+<br />
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>About Me</h3>
+      <p>
+        Software Engineer focused on building scalable, production-ready applications, resilient backend architectures, and cloud-native systems.
+      </p>
+      <ul>
+        <li><strong>Specialization:</strong> Full-Stack Engineering, Microservices &amp; Cloud Infrastructure</li>
+        <li><strong>Currently Exploring:</strong> Distributed Systems, System Design &amp; DevOps Automation</li>
+        <li><strong>Philosophy:</strong> <em>"First, solve the problem. Then, write the code."</em></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Engineering Profile</h3>
+<pre><code>role: Software Engineer @ SLIIT
+mission: Building scalable, production-ready software
+focus:
+  - Full-Stack Web Applications
+  - Backend Architecture &amp; REST APIs
+  - Cloud Infrastructure &amp; DevOps
+  - Mobile &amp; UI/UX Engineering
+status: Open to impactful opportunities</code></pre>
+    </td>
+  </tr>
+</table>
 
-<details>
-  <summary><h3>🚀 More About My Journey</h3></summary>
-  <br/>
-  
-  ```yaml
-  current_mission: "Building scalable, production-ready applications"
-  
-  interests:
-    - Full-Stack Web Development
-    - Backend Architecture & APIs
-    - Mobile Development
-    - Cloud Infrastructure
-    - UI/UX Design
-  
-  learning_philosophy: "Code, Break, Learn, Repeat 🔁"
-  
-  when_not_coding:
-    - Exploring new tech trends
-    - Contributing to open source
-    - Participating in hackathons
-    - Reading tech blogs
-  
-  favorite_quote: "First, solve the problem. Then, write the code."
-  ```
-  
-  <p align="center">
-    <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-  </p>
+<br />
 
-</details>
+## Tech Stack
 
----
+#### Frontend & UI
 
-## 🛠️ Tech Stack
+<table>
+  <tr>
+    <td align="center" width="140" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="34" height="34" alt="React.js" />
+      <br /><sub><strong>React.js</strong></sub>
+    </td>
+    <td align="center" width="140" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="34" height="34" alt="JavaScript" />
+      <br /><sub><strong>JavaScript</strong></sub>
+    </td>
+    <td align="center" width="140" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="34" height="34" alt="HTML5" />
+      <br /><sub><strong>HTML5</strong></sub>
+    </td>
+    <td align="center" width="140" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="34" height="34" alt="CSS3" />
+      <br /><sub><strong>CSS3</strong></sub>
+    </td>
+    <td align="center" width="140" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="34" height="34" alt="Tailwind CSS" />
+      <br /><sub><strong>Tailwind CSS</strong></sub>
+    </td>
+    <td align="center" width="140" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="34" height="34" alt="Figma" />
+      <br /><sub><strong>Figma</strong></sub>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
+#### Backend & Databases
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white&style=for-the-badge)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=fff&style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=for-the-badge)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff&style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=fff&style=for-the-badge)
+<table>
+  <tr>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="34" height="34" alt="Node.js" />
+      <br /><sub><strong>Node.js</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/ffffff" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/express/000000" />
+        <img src="https://cdn.simpleicons.org/express/ffffff" width="34" height="34" alt="Express.js" />
+      </picture>
+      <br /><sub><strong>Express.js</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="34" height="34" alt="Java" />
+      <br /><sub><strong>Java</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="34" height="34" alt="Spring Boot" />
+      <br /><sub><strong>Spring Boot</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="34" height="34" alt="C#" />
+      <br /><sub><strong>C#</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="34" height="34" alt="ASP.NET Core" />
+      <br /><sub><strong>ASP.NET Core</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.simpleicons.org/openapiinitiative/6BA539" width="34" height="34" alt="REST APIs" />
+      <br /><sub><strong>REST APIs</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="34" height="34" alt="MongoDB" />
+      <br /><sub><strong>MongoDB</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="34" height="34" alt="MySQL" />
+      <br /><sub><strong>MySQL</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="34" height="34" alt="PostgreSQL" />
+      <br /><sub><strong>PostgreSQL</strong></sub>
+    </td>
+  </tr>
+</table>
 
-### Frontend
-![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB&style=for-the-badge)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=fff&style=for-the-badge)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=fff&style=for-the-badge)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=fff&style=for-the-badge)
-![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?logo=mui&logoColor=fff&style=for-the-badge)
+#### Cloud, DevOps & Tooling
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=fff&style=for-the-badge)
-![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=fff&style=for-the-badge)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=fff&style=for-the-badge)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=fff&style=for-the-badge)
-![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?logo=spring&logoColor=fff&style=for-the-badge)
+<table>
+  <tr>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="34" height="34" alt="Linux" />
+      <br /><sub><strong>Linux</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="34" height="34" alt="Docker" />
+      <br /><sub><strong>Docker</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="34" height="34" alt="GitHub Actions" />
+      <br /><sub><strong>GitHub Actions</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="34" height="34" alt="AWS" />
+      <br /><sub><strong>AWS</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="34" height="34" alt="Nginx" />
+      <br /><sub><strong>Nginx</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.simpleicons.org/proxmox/E57000" width="34" height="34" alt="Proxmox" />
+      <br /><sub><strong>Proxmox</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pfsense/38BDF8" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/pfsense/212121" />
+        <img src="https://cdn.simpleicons.org/pfsense/38BDF8" width="34" height="34" alt="pfSense" />
+      </picture>
+      <br /><sub><strong>pfSense</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="34" height="34" alt="Git" />
+      <br /><sub><strong>Git</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717" />
+        <img src="https://cdn.simpleicons.org/github/ffffff" width="34" height="34" alt="GitHub" />
+      </picture>
+      <br /><sub><strong>GitHub</strong></sub>
+    </td>
+    <td align="center" width="168" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="34" height="34" alt="Postman" />
+      <br /><sub><strong>Postman</strong></sub>
+    </td>
+  </tr>
+</table>
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?logo=mongodb&logoColor=white&style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff&style=for-the-badge)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=000&style=for-the-badge)
+#### Mobile & AI
 
-### DevOps & Cloud
-![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?logo=docker&logoColor=white&style=for-the-badge)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=fff&style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=fff&style=for-the-badge)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?logo=vercel&logoColor=white&style=for-the-badge)
+<table>
+  <tr>
+    <td align="center" width="210" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="34" height="34" alt="Python" />
+      <br /><sub><strong>Python</strong></sub>
+    </td>
+    <td align="center" width="210" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="34" height="34" alt="FastAPI" />
+      <br /><sub><strong>FastAPI</strong></sub>
+    </td>
+    <td align="center" width="210" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="34" height="34" alt="Flutter" />
+      <br /><sub><strong>Flutter</strong></sub>
+    </td>
+    <td align="center" width="210" height="88">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="34" height="34" alt="Kotlin" />
+      <br /><sub><strong>Kotlin</strong></sub>
+    </td>
+  </tr>
+</table>
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=fff&style=for-the-badge)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=androidstudio&logoColor=fff&style=for-the-badge)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=fff&style=for-the-badge)
-![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=fff&style=for-the-badge)
+<br />
 
-</div>
-
----
-
+## GitHub Overview
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=IsaraSE&show_icons=true&theme=github_dark&bg_color=00000000&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=IsaraSE&show_icons=true&theme=default&bg_color=00000000&hide_border=true&title_color=0969da&icon_color=0969da&text_color=57606a" />
+    <img src="https://github-readme-stats.vercel.app/api?username=IsaraSE&show_icons=true&theme=transparent&hide_border=true" alt="IsaraSE GitHub Stats" height="170" />
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=IsaraSE&layout=compact&langs_count=8&theme=github_dark&bg_color=00000000&hide_border=true&title_color=58a6ff&text_color=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=IsaraSE&layout=compact&langs_count=8&theme=default&bg_color=00000000&hide_border=true&title_color=0969da&text_color=57606a" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsaraSE&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="IsaraSE Top Languages" height="170" />
+  </picture>
 </p>
 
+<br />
+
 <p align="center">
-  ⭐️ From <a href="https://github.com/isaraSE">isaraSE</a> | Let's build something amazing together!
+  <sub>Explore my pinned repositories below &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/isara-ekanayake-78b562318/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:em.isaraekanayake@gmail.com">em.isaraekanayake@gmail.com</a></sub>
 </p>
