@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="50%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#f0f7ff"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveStroke1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveStroke2" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="heroClip">
+      <rect x="0.5" y="0.5" width="879" height="195" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect x="0" y="0" width="880" height="196" fill="url(#heroBg)"/>
+    <rect x="0" y="0" width="880" height="196" fill="url(#heroGlow)"/>
+
+    <!-- Subtle sweeping curves matching the mockup -->
+    <path d="M -40 165 Q 150 95 275 -20" fill="none" stroke="url(#waveStroke1)" stroke-width="2"/>
+    <path d="M -20 190 Q 170 115 315 -10" fill="none" stroke="url(#waveStroke1)" stroke-width="1" opacity="0.5"/>
+    <path d="M 600 215 Q 740 120 910 85" fill="none" stroke="url(#waveStroke2)" stroke-width="2"/>
+    <path d="M 645 215 Q 765 135 910 105" fill="none" stroke="url(#waveStroke2)" stroke-width="1" opacity="0.5"/>
+
+    <!-- Centered GitHub Octocat silhouette -->
+    <g transform="translate(416, 26) scale(2.0)">
+      <path fill="#1f2328" fill-rule="evenodd" d="M12 1C5.923 1 1 5.923 1 12c0 4.867 3.149 8.979 7.521 10.436.55.096.756-.233.756-.522 0-.262-.013-1.128-.013-2.049-2.764.509-3.479-.674-3.699-1.292-.124-.317-.66-1.293-1.127-1.554-.385-.207-.936-.715-.014-.729.866-.014 1.485.797 1.691 1.128.99 1.663 2.571 1.196 3.204.907.096-.715.385-1.196.701-1.471-2.448-.275-5.005-1.224-5.005-5.432 0-1.196.426-2.186 1.128-2.956-.111-.275-.496-1.402.11-2.915 0 0 .921-.288 3.024 1.128a10.193 10.193 0 0 1 2.75-.371c.936 0 1.871.123 2.75.371 2.104-1.43 3.025-1.128 3.025-1.128.605 1.513.221 2.64.111 2.915.701.77 1.127 1.747 1.127 2.956 0 4.222-2.571 5.157-5.019 5.432.399.344.743 1.004.743 2.035 0 1.471-.014 2.654-.014 3.025 0 .289.206.632.756.522C19.851 20.979 23 16.854 23 12c0-6.077-4.922-11-11-11Z"/>
+    </g>
+
+    <!-- Name & Role -->
+    <text x="440" y="128" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="-0.4">Isara Ekanayake</text>
+    <text x="440" y="160" fill="#0969da" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" text-anchor="middle">Software Engineer</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="195" rx="12" ry="12" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>
